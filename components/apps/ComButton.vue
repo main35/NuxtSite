@@ -5,18 +5,19 @@ const { t } = useI18n()
 </script>
 
 <template>
-  <SafeLink to="https://a35hie.com/projects" class="fullWidth">
-    <button class="fullWidth comButton prominent">
-      <span class="a35hieCom">a35hie.com</span>
-      {{ t('apps.allProjects') }}
-      <Icon name="solar:arrow-right-line-duotone" />
-    </button>
+  <SafeLink
+    to="https://a35hie.com/projects"
+    class="fullWidth button comButton prominent"
+  >
+    <span class="a35hieCom">a35hie.com</span>
+    {{ t('apps.allProjects') }}
+    <Icon name="solar:arrow-right-line-duotone" />
   </SafeLink>
 </template>
 
 <style scoped lang="sass">
 .comButton
-  padding: 0.5rem
+  padding: 0.5rem !important
   font-weight: 600
   font-size: 1.25rem
   gap: 0.75rem

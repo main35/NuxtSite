@@ -36,11 +36,14 @@ useHead({
 
       <Spacer />
 
-      <a href="https://a35hie.gumroad.com" target="_blank">
-        <button id="goToGumroadButton">
-          <Icon name="mingcute:gumroad-fill" />
-          Gumroad
-        </button>
+      <a
+        href="https://a35hie.gumroad.com"
+        target="_blank"
+        class="button"
+        id="goToGumroadButton"
+      >
+        <Icon name="mingcute:gumroad-fill" />
+        Gumroad
       </a>
     </Hero>
 
@@ -83,11 +86,9 @@ useHead({
               <p>{{ asset.type }}</p>
             </div>
           </HStack>
-          <a download :href="`/cursors${cursor.downloadURL}`">
-            <button>
-              <Icon name="iconoir:finder" width="24" height="24" />
-              {{ t('goodies.cursors.download') }}
-            </button>
+          <a download :href="`/cursors${cursor.downloadURL}`" class="button">
+            <Icon name="iconoir:finder" width="24" height="24" />
+            {{ t('goodies.cursors.download') }}
           </a>
         </VStack>
       </VStack>

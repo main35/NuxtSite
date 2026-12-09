@@ -33,11 +33,13 @@ const meta = useRuntimeConfig()
           <VStack>
             <p>{{ t('footer.createdBy') }}</p>
 
-            <a href="https://repos.a35hie.me/main35/NuxtSite" target="_blank">
-              <button>
-                <Icon name="mingcute:github-fill" />
-                {{ t('footer.codeOnGh') }}
-              </button>
+            <a
+              href="https://repos.a35hie.me/main35/NuxtSite"
+              target="_blank"
+              class="button"
+            >
+              <Icon name="mingcute:github-fill" />
+              {{ t('footer.codeOnGh') }}
             </a>
           </VStack>
         </VStack>

@@ -4,7 +4,6 @@ import HStack from '+/layout/HStack.vue'
 import InteriorItem from '+/layout/InteriorItem.vue'
 import VStack from '+/layout/VStack.vue'
 import ProjectStackItem from '+/projects/ProjectStackItem.vue'
-import SafeLink from '+/utils/SafeLink.vue'
 
 const { t } = useI18n()
 
@@ -14,34 +13,30 @@ defineProps<{
 </script>
 
 <template>
-  <SafeLink :to="project.link">
-    <InteriorItem class="projectView">
-      <VStack class="projectInfo">
-        <img
-          :src="
-            project.preview ? project.preview : '/images/default-project.png'
-          "
-          alt="Project preview"
-        />
+  <InteriorItem :url="project.link" class="projectView">
+    <VStack class="projectInfo">
+      <img
+        :src="project.preview ? project.preview : '/images/default-project.png'"
+        alt="Project preview"
+      />
 
-        <h3>{{ project.name }}</h3>
-        <p class="light">{{ project.description }}</p>
+      <h3>{{ project.name }}</h3>
+      <p class="light">{{ project.description }}</p>
 
-        <HStack class="autoSpace fullWidth">
-          <HStack class="projectStack">
-            <ProjectStackItem
-              v-for="technology in project.technologies"
-              :technology="technology"
-            />
-          </HStack>
-
-          <button class="prominent goButton">
-            {{ t('apps.buttons.go') }}
-          </button>
+      <HStack class="autoSpace fullWidth">
+        <HStack class="projectStack">
+          <ProjectStackItem
+            v-for="technology in project.technologies"
+            :technology="technology"
+          />
         </HStack>
-      </VStack>
-    </InteriorItem>
-  </SafeLink>
+
+        <button class="prominent goButton">
+          {{ t('apps.buttons.go') }}
+        </button>
+      </HStack>
+    </VStack>
+  </InteriorItem>
 </template>
 
 <style scoped lang="sass">

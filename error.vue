@@ -26,11 +26,9 @@ const message = computed(() =>
       <p class="lead">{{ message }}</p>
 
       <HStack class="actions">
-        <SafeLink to="/">
-          <button class="prominent">
-            <Icon name="solar:home-angle-line-duotone" />
-            {{ t('error.goHome') }}
-          </button>
+        <SafeLink to="/" class="button prominent">
+          <Icon name="solar:home-angle-line-duotone" />
+          {{ t('error.goHome') }}
         </SafeLink>
       </HStack>
     </div>

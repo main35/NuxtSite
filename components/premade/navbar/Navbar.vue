@@ -106,8 +106,9 @@ function getUwuPath(): string {
                     <a
                       class="prominentLink"
                       href="https://github.com/main35/NuxtSite/issues"
-                      >{{ t('languages.reportError') }}</a
                     >
+                      {{ t('languages.reportError') }}
+                    </a>
                   </p>
                 </VStack>
 
@@ -120,17 +121,19 @@ function getUwuPath(): string {
               </Card>
             </Grid>
 
-            <a :href="getUwuPath()">
-              <button class="uwuButton" :class="{ prominent: uwu }">
-                <Icon
-                  :name="
-                    uwu
-                      ? 'coolicons:toggle-right-bulk-sharp'
-                      : 'coolicons:toggle-left-duocolor'
-                  "
-                />
-                UwU
-              </button>
+            <a
+              :href="getUwuPath()"
+              class="button uwuButton"
+              :class="{ prominent: uwu }"
+            >
+              <Icon
+                :name="
+                  uwu
+                    ? 'coolicons:toggle-right-bulk-sharp'
+                    : 'coolicons:toggle-left-duocolor'
+                "
+              />
+              UwU
             </a>
           </VStack>
 

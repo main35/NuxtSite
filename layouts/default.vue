@@ -92,10 +92,8 @@ onBeforeUnmount(() => {
           {{ t(showingUi ? 'app.hideInterface' : 'app.showInterface') }}
         </button>
 
-        <a href="https://ko-fi.com/s/b635cf0ef1" target="_blank">
-          <button>
-            <Icon name="solar:bag-heart-line-duotone" />{{ t('app.getWalls') }}
-          </button>
+        <a href="https://ko-fi.com/s/b635cf0ef1" target="_blank" class="button">
+          <Icon name="solar:bag-heart-line-duotone" />{{ t('app.getWalls') }}
         </a>
       </HStack>
 

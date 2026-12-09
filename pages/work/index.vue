@@ -22,11 +22,14 @@ setHeadMeta({
 
       <Spacer />
 
-      <a href="https://repos.a35hie.me" target="_blank">
-        <button id="allReposButton">
-          <Icon name="mingcute:github-fill" />
-          {{ t('apps.allRepos') }}
-        </button>
+      <a
+        href="https://repos.a35hie.me"
+        target="_blank"
+        id="allReposButton"
+        class="button"
+      >
+        <Icon name="mingcute:github-fill" />
+        {{ t('apps.allRepos') }}
       </a>
     </Hero>
 

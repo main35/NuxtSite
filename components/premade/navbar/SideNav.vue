@@ -22,42 +22,36 @@ function isActive(link: NavLink): boolean {
 
 <template>
   <VStack class="sideNav sidebarModeOnly">
-    <SafeLink to="/" class="fullWidth">
-      <HStack class="sideNavItem profileNavItem">
-        <img class="avatar" src="/images/avatar-christmas.webp" alt="Avatar" />
+    <SafeLink to="/" class="fullWidth sideNavItem profileNavItem">
+      <img class="avatar" src="/images/avatar-christmas.webp" alt="Avatar" />
 
-        <HStack class="nameAndClock">
-          <h2>{{ t('name') }}</h2>
-          <Clock />
-        </HStack>
+      <HStack class="nameAndClock">
+        <h2>{{ t('name') }}</h2>
+        <Clock />
       </HStack>
     </SafeLink>
 
     <SafeLink
       v-for="(link, i) in [HomeNavLink, ...NavLinks]"
       :to="link.link"
-      class="fullWidth"
+      class="fullWidth sideNavItem"
+      :class="{ selected: isActive(link) }"
+      :style="{ '--index': i }"
     >
-      <HStack
-        class="sideNavItem"
-        :class="{ selected: isActive(link) }"
-        :style="{ '--index': i }"
-      >
-        <div class="sideNavImageContainer" :style="{ '--tint': link.tint }">
-          <Icon
-            v-if="link.icon"
-            :name="
-              isActive(link)
-                ? link.icon.replace('line-duotone', 'bold-duotone')
-                : link.icon
-            "
-          />
+      <div class="sideNavImageContainer" :style="{ '--tint': link.tint }">
+        <Icon
+          v-if="link.icon"
+          :name="
+            isActive(link)
+              ? link.icon.replace('line-duotone', 'bold-duotone')
+              : link.icon
+          "
+        />
 
-          <div class="sideNavImageBackground" />
-        </div>
+        <div class="sideNavImageBackground" />
+      </div>
 
-        <h3>{{ t(link.text) }}</h3>
-      </HStack>
+      <h3>{{ t(link.text) }}</h3>
     </SafeLink>
 
     <VStack class="sideStart fullWidth">

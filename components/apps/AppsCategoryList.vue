@@ -47,10 +47,8 @@ defineProps<{
           <div class="appDownloads">
             <AppLink :to="app.link" :disabled="app.disabled ?? false" />
 
-            <a v-if="app.github" :href="app.github">
-              <button class="transparent">
-                <Icon name="mingcute:github-fill" width="24" height="24" />
-              </button>
+            <a v-if="app.github" :href="app.github" class="button transparent">
+              <Icon name="mingcute:github-fill" width="24" height="24" />
             </a>
           </div>
         </InteriorItem>
@@ -77,9 +75,11 @@ defineProps<{
 
 .appIcon
   position: relative
-  border-radius: 0.9rem
   width: 3.5rem
   height: 3.5rem
+
+.appIcon, .appIcon :deep(img)
+  border-radius: 0.9rem !important
 
 .appDetails
   display: flex

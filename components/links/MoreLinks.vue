@@ -12,28 +12,27 @@ const { t } = useI18n()
     <CardTitle title="links.more" icon="solar:menu-dots-line-duotone" />
 
     <HStack>
-      <a v-for="link in MoreLinks" :href="link.url" target="_blank">
-        <button>
-          <Icon :name="link.icon" />
-          {{ link.name }}
-        </button>
+      <a
+        v-for="link in MoreLinks"
+        :href="link.url"
+        target="_blank"
+        class="button"
+      >
+        <Icon :name="link.icon" />
+        {{ link.name }}
       </a>
     </HStack>
 
     <h3>{{ t('links.playlists') }}</h3>
     <HStack>
-      <SafeLink to="/playlists/ash26">
-        <button>
-          <Icon name="solar:music-note-outline" />
-          ash '26 ૮꒰ ˶> ༝ < ྀི˶꒱ა
-        </button>
+      <SafeLink to="/playlists/ash26" class="button">
+        <Icon name="solar:music-note-outline" />
+        ash '26 ૮꒰ ˶> ༝ < ྀི˶꒱ა
       </SafeLink>
 
-      <SafeLink to="/playlists/topsongs">
-        <button>
-          <Icon name="solar:music-note-outline" />
-          Top Songs
-        </button>
+      <SafeLink to="/playlists/topsongs" class="button">
+        <Icon name="solar:music-note-outline" />
+        Top Songs
       </SafeLink>
     </HStack>
   </Card>

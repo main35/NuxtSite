@@ -38,11 +38,9 @@ onUnmounted(() => {
         </transition>
       </div>
 
-      <SafeLink to="/links">
-        <button class="transparent">
-          <Icon name="solar:link-minimalistic-2-line-duotone" />
-          {{ t('app.more') }}
-        </button>
+      <SafeLink to="/links" class="button">
+        <Icon name="solar:link-minimalistic-2-line-duotone" />
+        {{ t('app.more') }}
       </SafeLink>
     </HStack>
   </ClientOnly>

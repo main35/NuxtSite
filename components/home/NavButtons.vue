@@ -8,14 +8,14 @@ const { t } = useI18n()
 
 <template>
   <VStack class="fullWidth" id="navButtons">
-    <SafeLink v-for="link in NavLinks" :to="link.link" class="fullWidth">
-      <button
-        class="transparent navButton"
-        :disabled="$route.path.includes(link.link)"
-      >
-        <Icon v-if="link.icon" :name="link.icon" />
-        {{ t(link.text) }}
-      </button>
+    <SafeLink
+      v-for="link in NavLinks"
+      :to="link.link"
+      class="button transparent navButton fullWidth"
+      :disabled="$route.path.includes(link.link)"
+    >
+      <Icon v-if="link.icon" :name="link.icon" />
+      {{ t(link.text) }}
     </SafeLink>
   </VStack>
 </template>

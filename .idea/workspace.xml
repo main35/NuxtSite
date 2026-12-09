@@ -7,56 +7,29 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="85f21143-7382-478f-90b5-9a059d90a25e" name="Changes" comment="add snow, christmas avatar">
+    <list default="true" id="85f21143-7382-478f-90b5-9a059d90a25e" name="Changes" comment="switch to nuxt icon, remove ring, clean up">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/bun.lock" beforeDir="false" afterPath="$PROJECT_DIR$/bun.lock" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/components/apps/AppLink.vue" beforeDir="false" afterPath="$PROJECT_DIR$/components/apps/AppLink.vue" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/components/apps/AppsCategoryList.vue" beforeDir="false" afterPath="$PROJECT_DIR$/components/apps/AppsCategoryList.vue" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/components/apps/ComButton.vue" beforeDir="false" afterPath="$PROJECT_DIR$/components/apps/ComButton.vue" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/components/games/RingGame.vue" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/components/home/IntroHero.vue" beforeDir="false" afterPath="$PROJECT_DIR$/components/home/IntroHero.vue" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/components/home/NavButtons.vue" beforeDir="false" afterPath="$PROJECT_DIR$/components/home/NavButtons.vue" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/components/langs/ModernLangPicker.vue" beforeDir="false" afterPath="$PROJECT_DIR$/components/langs/ModernLangPicker.vue" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/components/layout/IconItem.vue" beforeDir="false" afterPath="$PROJECT_DIR$/components/layout/IconItem.vue" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/components/layout/InteriorItem.vue" beforeDir="false" afterPath="$PROJECT_DIR$/components/layout/InteriorItem.vue" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/components/links/LinkTicker.client.vue" beforeDir="false" afterPath="$PROJECT_DIR$/components/links/LinkTicker.client.vue" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/components/links/MoreLinks.vue" beforeDir="false" afterPath="$PROJECT_DIR$/components/links/MoreLinks.vue" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/components/premade/BottomFooter.vue" beforeDir="false" afterPath="$PROJECT_DIR$/components/premade/BottomFooter.vue" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/components/premade/CodeBlock.vue" beforeDir="false" afterPath="$PROJECT_DIR$/components/premade/CodeBlock.vue" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/components/premade/CutiesCard.vue" beforeDir="false" afterPath="$PROJECT_DIR$/components/premade/CutiesCard.vue" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/components/premade/LargeIcon.vue" beforeDir="false" afterPath="$PROJECT_DIR$/components/premade/LargeIcon.vue" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/components/premade/navbar/Navbar.vue" beforeDir="false" afterPath="$PROJECT_DIR$/components/premade/navbar/Navbar.vue" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/components/premade/navbar/SideNav.vue" beforeDir="false" afterPath="$PROJECT_DIR$/components/premade/navbar/SideNav.vue" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/components/premade/navbar/SitePick.vue" beforeDir="false" afterPath="$PROJECT_DIR$/components/premade/navbar/SitePick.vue" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/components/premade/navbar/SitePicker.vue" beforeDir="false" afterPath="$PROJECT_DIR$/components/premade/navbar/SitePicker.vue" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/components/projects/ProjectStackItem.vue" beforeDir="false" afterPath="$PROJECT_DIR$/components/projects/ProjectStackItem.vue" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/components/utils/CardTitle.vue" beforeDir="false" afterPath="$PROJECT_DIR$/components/utils/CardTitle.vue" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/data/NavLinks.ts" beforeDir="false" afterPath="$PROJECT_DIR$/data/NavLinks.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/components/projects/ProjectView.vue" beforeDir="false" afterPath="$PROJECT_DIR$/components/projects/ProjectView.vue" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/error.vue" beforeDir="false" afterPath="$PROJECT_DIR$/error.vue" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/i18n/locales/pages/pages-de.json" beforeDir="false" afterPath="$PROJECT_DIR$/i18n/locales/pages/pages-de.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/i18n/locales/pages/pages-en.json" beforeDir="false" afterPath="$PROJECT_DIR$/i18n/locales/pages/pages-en.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/i18n/locales/pages/pages-es.json" beforeDir="false" afterPath="$PROJECT_DIR$/i18n/locales/pages/pages-es.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/i18n/locales/pages/pages-fi.json" beforeDir="false" afterPath="$PROJECT_DIR$/i18n/locales/pages/pages-fi.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/i18n/locales/pages/pages-fr.json" beforeDir="false" afterPath="$PROJECT_DIR$/i18n/locales/pages/pages-fr.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/i18n/locales/pages/pages-ja.json" beforeDir="false" afterPath="$PROJECT_DIR$/i18n/locales/pages/pages-ja.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/i18n/locales/pages/pages-kk.json" beforeDir="false" afterPath="$PROJECT_DIR$/i18n/locales/pages/pages-kk.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/i18n/locales/pages/pages-pl.json" beforeDir="false" afterPath="$PROJECT_DIR$/i18n/locales/pages/pages-pl.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/i18n/locales/pages/pages-pt.json" beforeDir="false" afterPath="$PROJECT_DIR$/i18n/locales/pages/pages-pt.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/i18n/locales/pages/pages-ru.json" beforeDir="false" afterPath="$PROJECT_DIR$/i18n/locales/pages/pages-ru.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/i18n/locales/pages/pages-uk.json" beforeDir="false" afterPath="$PROJECT_DIR$/i18n/locales/pages/pages-uk.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/i18n/locales/pages/pages-zh.json" beforeDir="false" afterPath="$PROJECT_DIR$/i18n/locales/pages/pages-zh.json" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/layouts/default.vue" beforeDir="false" afterPath="$PROJECT_DIR$/layouts/default.vue" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/nuxt.config.ts" beforeDir="false" afterPath="$PROJECT_DIR$/nuxt.config.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/package.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/package.ts" beforeDir="false" afterPath="$PROJECT_DIR$/package.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/pages/creator/csv-to-json/index.vue" beforeDir="false" afterPath="$PROJECT_DIR$/pages/creator/csv-to-json/index.vue" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/pages/extras.vue" beforeDir="false" afterPath="$PROJECT_DIR$/pages/extras.vue" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/pages/playlists/[slug].vue" beforeDir="false" afterPath="$PROJECT_DIR$/pages/playlists/[slug].vue" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/pages/ring.vue" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/pages/work/[slug].vue" beforeDir="false" afterPath="$PROJECT_DIR$/pages/work/[slug].vue" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/pages/work/index.vue" beforeDir="false" afterPath="$PROJECT_DIR$/pages/work/index.vue" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/postcss.config.ts" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/styles/button.sass" beforeDir="false" afterPath="$PROJECT_DIR$/styles/button.sass" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/styles/utilities.sass" beforeDir="false" afterPath="$PROJECT_DIR$/styles/utilities.sass" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -140,61 +113,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0002884426396759" />
-      <entry key="MS500" value="1.2367679764615849" />
-      <entry key="S2" value="2.1626337054163045" />
-      <entry key="S5" value="3.0942535732532006" />
-      <entry key="S10" value="3.9977822038345128" />
-      <entry key="S30" value="5.657759309429637" />
-      <entry key="S60" value="7.165447488733727" />
-      <entry key="M2" value="8.861968118309987" />
-      <entry key="M5" value="13.654230496516705" />
-      <entry key="M10" value="36.403265589886864" />
-      <entry key="M15" value="67.83520459245975" />
-      <entry key="M30" value="151.35536380736323" />
-      <entry key="H1" value="271.4917003682581" />
-      <entry key="H2" value="459.1591970125749" />
-      <entry key="H4" value="771.4250275967241" />
-      <entry key="D1" value="2597.3890747259024" />
-      <entry key="W1" value="4345.858747346491" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0" />
+      <entry key="S5" value="1.0000000000054035" />
+      <entry key="S10" value="1.0000040280347837" />
+      <entry key="S30" value="1.0359394411453187" />
+      <entry key="S60" value="1.434405005790854" />
+      <entry key="M2" value="3.1549824011770555" />
+      <entry key="M5" value="11.581509465818694" />
+      <entry key="M10" value="30.190300158857855" />
+      <entry key="M15" value="53.308526300708195" />
+      <entry key="M30" value="131.22029584816266" />
+      <entry key="H1" value="266.54587635170606" />
+      <entry key="H2" value="476.32721650062535" />
+      <entry key="H4" value="808.8011562457899" />
+      <entry key="D1" value="2678.826939157486" />
+      <entry key="W1" value="4467.365989264521" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="1.1579720609109393E-89" />
-      <entry key="MS500" value="1.6320731355160428E-18" />
-      <entry key="S2" value="3.574249832986973E-5" />
-      <entry key="S5" value="0.016651960582810633" />
-      <entry key="S10" value="0.1326024232912756" />
-      <entry key="S30" value="0.80015672372639" />
-      <entry key="S60" value="1.6425052824059383" />
-      <entry key="M2" value="2.516397061053705" />
-      <entry key="M5" value="3.4848394648193755" />
-      <entry key="M10" value="4.430831752905469" />
-      <entry key="M15" value="5.512258631232404" />
-      <entry key="M30" value="11.620211099467104" />
-      <entry key="H1" value="31.441702300465725" />
-      <entry key="H2" value="75.0544156216538" />
-      <entry key="H4" value="154.47428958977744" />
-      <entry key="D1" value="672.9536230183351" />
-      <entry key="W1" value="1217.0230142700138" />
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="9.864076752382126E-115" />
+      <entry key="S2" value="5.222087139894496E-29" />
+      <entry key="S5" value="8.725842995243168E-12" />
+      <entry key="S10" value="5.1531317182237335E-6" />
+      <entry key="S30" value="0.04153772126408337" />
+      <entry key="S60" value="0.4670744828698972" />
+      <entry key="M2" value="2.3014152379381887" />
+      <entry key="M5" value="10.923031869525987" />
+      <entry key="M10" value="23.88675492463012" />
+      <entry key="M15" value="32.91637453597474" />
+      <entry key="M30" value="49.41129891513549" />
+      <entry key="H1" value="73.36805472539179" />
+      <entry key="H2" value="118.2927555873922" />
+      <entry key="H4" value="199.17124716639663" />
+      <entry key="D1" value="724.2852296318598" />
+      <entry key="W1" value="1278.523004488158" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.5549750162299777" />
-      <entry key="MS500" value="1.1043397940058883" />
-      <entry key="S2" value="2.0972386665348943" />
-      <entry key="S5" value="3.0555251541840605" />
-      <entry key="S10" value="4.082937066754488" />
-      <entry key="S30" value="6.424066284545801" />
-      <entry key="S60" value="8.780819140559077" />
-      <entry key="M2" value="11.35909619533308" />
-      <entry key="M5" value="17.127021860397413" />
-      <entry key="M10" value="40.82234598851725" />
-      <entry key="M15" value="73.33478836599059" />
-      <entry key="M30" value="162.96038137631984" />
-      <entry key="H1" value="302.91452064918604" />
-      <entry key="H2" value="534.1914725044642" />
-      <entry key="H4" value="925.8763912004381" />
-      <entry key="D1" value="3270.32737198326" />
-      <entry key="W1" value="5562.87794306687" />
+      <entry key="MS100" value="0.5358867312681466" />
+      <entry key="MS500" value="0.8827029962906549" />
+      <entry key="S2" value="0.969289816935065" />
+      <entry key="S5" value="0.9876008614580061" />
+      <entry key="S10" value="0.9937898129046473" />
+      <entry key="S30" value="1.0741598580091958" />
+      <entry key="S60" value="1.8935438702751461" />
+      <entry key="M2" value="5.437974499960265" />
+      <entry key="M5" value="22.465851026014125" />
+      <entry key="M10" value="54.03355441747826" />
+      <entry key="M15" value="86.18412821004009" />
+      <entry key="M30" value="180.59846286438162" />
+      <entry key="H1" value="339.88583990011335" />
+      <entry key="H2" value="594.5935256812412" />
+      <entry key="H4" value="1007.94732876259" />
+      <entry key="D1" value="3403.0963252530073" />
+      <entry key="W1" value="5745.885068392822" />
     </decayedShown>
   </component>
   <component name="ProblemsViewState">
@@ -285,7 +258,7 @@
       <recent name="$PROJECT_DIR$/i18n/locales/pages" />
     </key>
   </component>
-  <component name="RunManager" selected="npm.build">
+  <component name="RunManager" selected="npm.format">
     <configuration name="build" type="js.build_tools.npm" nameIsGenerated="true">
       <package-json value="$PROJECT_DIR$/package.json" />
       <command value="run" />
@@ -1780,7 +1753,6 @@
   <component name="VcsManagerConfiguration">
     <option name="CHECK_CODE_SMELLS_BEFORE_PROJECT_COMMIT" value="false" />
     <option name="CHECK_NEW_TODO" value="false" />
-    <MESSAGE value="fix up og image" />
     <MESSAGE value="switch to webp rendering for og image" />
     <MESSAGE value="add ring instead of starhop" />
     <MESSAGE value="fix locale codes to correct locales, add flags, convert american english to canadian english, update footer / langs card designs, clean up colors.sass, localize app button names, add new large name logo asset, update project view to give stack items more space + make going to link more clear, remove typeerrors in lang picker, more cleanup" />
@@ -1805,7 +1777,8 @@
     <MESSAGE value="update dependencies, disable script/style indents" />
     <MESSAGE value="rewrite localization verification script" />
     <MESSAGE value="add snow, christmas avatar" />
-    <option name="LAST_COMMIT_MESSAGE" value="add snow, christmas avatar" />
+    <MESSAGE value="switch to nuxt icon, remove ring, clean up" />
+    <option name="LAST_COMMIT_MESSAGE" value="switch to nuxt icon, remove ring, clean up" />
   </component>
   <component name="XSLT-Support.FileAssociations.UIState">
     <expand />

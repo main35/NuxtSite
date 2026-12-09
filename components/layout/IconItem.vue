@@ -73,24 +73,27 @@ onBeforeUnmount(() => {
 </script>
 
 <template>
-  <a v-if="link" :href="link" target="_blank" rel="noopener noreferrer">
-    <InteriorItem class="iconItem" :class="{ light, colored }">
-      <div v-if="tag" class="tag">{{ tag }}</div>
+  <InteriorItem
+    v-if="link"
+    :url="link"
+    class="iconItem"
+    :class="{ light, colored }"
+  >
+    <div v-if="tag" class="tag">{{ tag }}</div>
 
-      <div class="iconContainer">
-        <span
-          v-if="colored && maskUrl"
-          class="iconMask"
-          :style="{ '--icon-mask': maskUrl }"
-        />
+    <div class="iconContainer">
+      <span
+        v-if="colored && maskUrl"
+        class="iconMask"
+        :style="{ '--icon-mask': maskUrl }"
+      />
 
-        <Icon v-if="!colored || !maskUrl" class="iconFallback" :name="icon" />
-        <Icon v-if="colored && maskUrl" class="iconHover" :name="icon" />
-      </div>
+      <Icon v-if="!colored || !maskUrl" class="iconFallback" :name="icon" />
+      <Icon v-if="colored && maskUrl" class="iconHover" :name="icon" />
+    </div>
 
-      <p>{{ name }}</p>
-    </InteriorItem>
-  </a>
+    <p>{{ name }}</p>
+  </InteriorItem>
 
   <InteriorItem v-else class="iconItem" :class="{ light, colored }">
     <div v-if="tag" class="tag">{{ tag }}</div>

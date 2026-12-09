@@ -45,11 +45,13 @@ if (uwu.value) {
 <template>
   <div class="hero">
     <div class="heroMedia">
-      <SafeLink v-if="currentArt" :to="currentArt.origUrl">
-        <button class="heroMediaAttribution">
-          <Icon name="solar:pallete-2-line-duotone" />
-          {{ t('intro.artBy', { artist: currentArt.artist }) }}
-        </button>
+      <SafeLink
+        v-if="currentArt"
+        :to="currentArt.origUrl"
+        class="button heroMediaAttribution"
+      >
+        <Icon name="solar:pallete-2-line-duotone" />
+        {{ t('intro.artBy', { artist: currentArt.artist }) }}
       </SafeLink>
 
       <img
@@ -73,26 +75,20 @@ if (uwu.value) {
 
       <HStack class="fullWidth autoSpace heroButtons">
         <HStack>
-          <SafeLink to="https://github.com/a35hie">
-            <button>
-              <Icon name="mingcute:github-fill" />
-              {{ t('intro.github') }}
-            </button>
+          <SafeLink to="https://github.com/a35hie" class="button">
+            <Icon name="mingcute:github-fill" />
+            {{ t('intro.github') }}
           </SafeLink>
 
-          <SafeLink to="mailto:ash@a35.dev">
-            <button>
-              <Icon name="solar:plain-line-duotone" />
-              {{ t('intro.email') }}
-            </button>
+          <SafeLink to="mailto:ash@a35.dev" class="button">
+            <Icon name="solar:plain-line-duotone" />
+            {{ t('intro.email') }}
           </SafeLink>
         </HStack>
 
-        <SafeLink to="/links">
-          <button class="transparent">
-            <Icon name="solar:link-minimalistic-2-line-duotone" />
-            {{ t('app.more') }}
-          </button>
+        <SafeLink to="/links" class="button transparent">
+          <Icon name="solar:link-minimalistic-2-line-duotone" />
+          {{ t('app.more') }}
         </SafeLink>
       </HStack>
     </div>

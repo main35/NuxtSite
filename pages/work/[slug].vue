@@ -69,11 +69,9 @@ function getIcon(type: string): Component {
 
       <Spacer />
 
-      <SafeLink to="/work#apps">
-        <button>
-          <Icon name="solar:arrow-left-line-duotone" />
-          {{ t('pages.work') }}
-        </button>
+      <SafeLink to="/work#apps" class="button">
+        <Icon name="solar:arrow-left-line-duotone" />
+        {{ t('pages.work') }}
       </SafeLink>
     </Hero>
 
@@ -90,11 +88,10 @@ function getIcon(type: string): Component {
             :href="link.url"
             target="_blank"
             rel="noopener noreferrer"
+            class="button"
           >
-            <button>
-              <component :is="getIcon(link.type)" class="icon" />
-              {{ link.title }}
-            </button>
+            <component :is="getIcon(link.type)" class="icon" />
+            {{ link.title }}
           </a>
         </HStack>
 

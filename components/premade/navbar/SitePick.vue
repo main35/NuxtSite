@@ -1,5 +1,4 @@
 <script setup lang="ts">
-import HStack from '+/layout/HStack.vue'
 import NotificationDot from '+/premade/NotificationDot.vue'
 import SafeLink from '+/utils/SafeLink.vue'
 
@@ -14,16 +13,14 @@ defineProps<{
 </script>
 
 <template>
-  <SafeLink :to="to" class="fullWidth">
-    <HStack class="sitePick">
-      <div class="icon">
-        <Icon :name="icon" />
-      </div>
+  <SafeLink :to="to" class="sitePick">
+    <div class="icon">
+      <Icon :name="icon" />
+    </div>
 
-      <h3>{{ t(title) }}</h3>
+    <h3>{{ t(title) }}</h3>
 
-      <NotificationDot v-if="updated" />
-    </HStack>
+    <NotificationDot v-if="updated" />
   </SafeLink>
 </template>
 
@@ -32,6 +29,8 @@ defineProps<{
   width: 100%
   border-radius: 1.25rem
   transition: background 0.2s ease
+  gap: 0.5rem
+  justify-content: flex-start
 
   .icon
     width: 2.75rem

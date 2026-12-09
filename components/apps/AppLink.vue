@@ -22,23 +22,23 @@ const isExternal = computed(() => {
     :to="!isExternal ? localePath(to) : undefined"
     :target="isExternal ? '_blank' : undefined"
     :rel="isExternal ? 'noopener noreferrer' : undefined"
-    class="app-link"
+    class="app-link button appLinkButton"
+    :disabled="disabled ?? false"
   >
-    <button :disabled="disabled ?? false" class="appLinkButton">
-      <Icon
-        :name="
-          disabled
-            ? 'solar:clock-circle-line-duotone'
-            : 'solar:arrow-right-up-line-duotone'
-        "
-      />
+    <Icon
+      :name="
+        disabled
+          ? 'solar:clock-circle-line-duotone'
+          : 'solar:arrow-right-up-line-duotone'
+      "
+    />
 
-      {{ disabled ? t('apps.buttons.soon') : (label ?? t('apps.buttons.go')) }}
-    </button>
+    {{ disabled ? t('apps.buttons.soon') : (label ?? t('apps.buttons.go')) }}
   </Component>
 </template>
 
 <style scoped lang="sass">
 .appLinkButton
   text-wrap: nowrap
+  padding: 0.5rem !important
 </style>
