@@ -1,6 +1,4 @@
 <script setup lang="ts">
-import { Icon } from '@iconify/vue'
-
 import HStack from '+/layout/HStack.vue'
 import SafeLink from '+/utils/SafeLink.vue'
 
@@ -30,15 +28,8 @@ const message = computed(() =>
       <HStack class="actions">
         <SafeLink to="/">
           <button class="prominent">
-            <Icon icon="solar:home-angle-line-duotone" />
+            <Icon name="solar:home-angle-line-duotone" />
             {{ t('error.goHome') }}
-          </button>
-        </SafeLink>
-
-        <SafeLink to="/ring">
-          <button class="transparent">
-            <Icon icon="solar:gamepad-line-duotone" />
-            {{ t('error.playRing') }}
           </button>
         </SafeLink>
       </HStack>

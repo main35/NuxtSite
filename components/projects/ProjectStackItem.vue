@@ -1,6 +1,4 @@
 <script setup lang="ts">
-import { Icon } from '@iconify/vue'
-
 import type { Technology } from ':/technology'
 import HStack from '+/layout/HStack.vue'
 
@@ -14,7 +12,7 @@ defineProps<{
 <template>
   <VTooltip>
     <HStack class="projectStackItem">
-      <Icon :icon="technology.icon" />
+      <Icon :name="technology.icon" />
     </HStack>
 
     <template #popper>
@@ -28,7 +26,7 @@ defineProps<{
 
 <style scoped lang="sass">
 .projectStackItem
-  svg
+  span.iconify
     width: 1.5rem
     height: 1.5rem
 </style>

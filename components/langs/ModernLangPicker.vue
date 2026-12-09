@@ -1,5 +1,4 @@
 <script setup lang="ts">
-import { Icon } from '@iconify/vue'
 import type { LocaleObject } from '@nuxtjs/i18n'
 import { computed, ref, watch } from 'vue'
 
@@ -120,7 +119,7 @@ watch(
 <template>
   <VStack class="modernLangPicker fullWidth">
     <HStack class="searchBox fullWidth">
-      <Icon icon="solar:magnifer-line-duotone" />
+      <Icon name="solar:magnifer-line-duotone" />
       <input
         v-model="query"
         type="text"
@@ -141,7 +140,7 @@ watch(
         }"
         @click="setPending(item.code)"
       >
-        <Icon class="langIcon" :icon="flagIcon(item.language)" />
+        <Icon class="langIcon" :name="flagIcon(item.language)" />
         {{ item.name }}
       </button>
     </div>
@@ -151,7 +150,7 @@ watch(
       :disabled="!pendingLocale"
       @click="confirmLanguage"
     >
-      <Icon icon="solar:global-line-duotone" />
+      <Icon name="solar:global-line-duotone" />
       {{ t('home.languages.confirm', { language: pendingLocale?.name }) }}
     </button>
   </VStack>

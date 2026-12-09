@@ -58,31 +58,10 @@
     "foundError": "Znalazłeś błąd w tłumaczeniu?",
     "reportError": "Daj mi znać."
   },
-  "ring": {
-    "title": "Ring",
-    "description": "Obrotowa wersja klasycznej gry Breakout.",
-    "controls": "Poruszaj się za pomocą myszy, klawiszy A/S lub strzałek. Nie pozwól, aby piłka wypadła!",
-    "start": "Start",
-    "restart": "Zagraj ponownie",
-    "level": "Poziom",
-    "blocks": "Bloki",
-    "lives": "Życia",
-    "gameOver": "Koniec gry",
-    "complete": "Poziom ukończony!",
-    "aria": "Gra Ring",
-    "left": "Porusz w lewo",
-    "right": "Porusz w prawo",
-    "paused": "Wstrzymano",
-    "resume": "Wznów",
-    "lifeLost": "Straciłeś życie!",
-    "continue": "Kontynuuj",
-    "nextLevel": "Przechodzenie do następnego poziomu..."
-  },
   "error": {
     "label": "Błąd",
     "message404": "Nie udało się znaleźć tej strony.",
     "messageDefault": "Spróbuj ponownie lub wróć na stronę główną.",
-    "goHome": "Strona główna",
-    "playRing": "Zagraj w Ring"
+    "goHome": "Strona główna"
   }
 }

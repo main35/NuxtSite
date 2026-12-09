@@ -1,6 +1,4 @@
 <script setup lang="ts">
-import { Icon } from '@iconify/vue'
-
 import Card from '+/layout/Card.vue'
 import HStack from '+/layout/HStack.vue'
 import CardTitle from '+/utils/CardTitle.vue'
@@ -16,7 +14,7 @@ const { t } = useI18n()
     <HStack>
       <a v-for="link in MoreLinks" :href="link.url" target="_blank">
         <button>
-          <Icon :icon="link.icon" />
+          <Icon :name="link.icon" />
           {{ link.name }}
         </button>
       </a>
@@ -26,14 +24,14 @@ const { t } = useI18n()
     <HStack>
       <SafeLink to="/playlists/ash26">
         <button>
-          <Icon icon="solar:music-note-outline" />
+          <Icon name="solar:music-note-outline" />
           ash '26 ૮꒰ ˶> ༝ < ྀི˶꒱ა
         </button>
       </SafeLink>
 
       <SafeLink to="/playlists/topsongs">
         <button>
-          <Icon icon="solar:music-note-outline" />
+          <Icon name="solar:music-note-outline" />
           Top Songs
         </button>
       </SafeLink>

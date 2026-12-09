@@ -1,6 +1,4 @@
 <script setup lang="ts">
-import { Icon } from '@iconify/vue'
-
 import HStack from '+/layout/HStack.vue'
 const { t } = useI18n()
 
@@ -13,7 +11,7 @@ defineProps<{
 <template>
   <HStack class="autoSpace fullWidth cardTitleContainer">
     <HStack class="cardTitle">
-      <Icon :icon="icon" />
+      <Icon :name="icon" />
       <h2>{{ t(title) }}</h2>
     </HStack>
 
@@ -28,7 +26,7 @@ defineProps<{
   margin-bottom: 0.5rem
   padding: 0.25rem 0.3rem
 
-  svg
+  span.iconify
     width: 1.5rem
     height: 1.5rem
 

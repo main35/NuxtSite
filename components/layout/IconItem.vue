@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { getIcon, Icon, loadIcons } from '@iconify/vue'
+import { getIcon, loadIcons } from '@iconify/vue'
 import { onBeforeUnmount, ref, watch } from 'vue'
 
 import InteriorItem from '+/layout/InteriorItem.vue'
@@ -84,8 +84,8 @@ onBeforeUnmount(() => {
           :style="{ '--icon-mask': maskUrl }"
         />
 
-        <Icon v-if="!colored || !maskUrl" class="iconFallback" :icon="icon" />
-        <Icon v-if="colored && maskUrl" class="iconHover" :icon="icon" />
+        <Icon v-if="!colored || !maskUrl" class="iconFallback" :name="icon" />
+        <Icon v-if="colored && maskUrl" class="iconHover" :name="icon" />
       </div>
 
       <p>{{ name }}</p>
@@ -96,7 +96,7 @@ onBeforeUnmount(() => {
     <div v-if="tag" class="tag">{{ tag }}</div>
 
     <div class="iconContainer">
-      <Icon class="iconFallback" :icon="icon" />
+      <Icon class="iconFallback" :name="icon" />
     </div>
 
     <p>{{ name }}</p>
@@ -122,7 +122,7 @@ onBeforeUnmount(() => {
     width: 3rem
     height: 3rem
 
-    svg,
+    span.iconify,
     .iconMask
       width: 100%
       height: 100%

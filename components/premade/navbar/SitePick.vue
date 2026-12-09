@@ -1,6 +1,4 @@
 <script setup lang="ts">
-import { Icon } from '@iconify/vue'
-
 import HStack from '+/layout/HStack.vue'
 import NotificationDot from '+/premade/NotificationDot.vue'
 import SafeLink from '+/utils/SafeLink.vue'
@@ -19,7 +17,7 @@ defineProps<{
   <SafeLink :to="to" class="fullWidth">
     <HStack class="sitePick">
       <div class="icon">
-        <Icon :icon="icon" />
+        <Icon :name="icon" />
       </div>
 
       <h3>{{ t(title) }}</h3>
@@ -44,7 +42,7 @@ defineProps<{
     justify-content: center
     border-radius: 1.25rem
 
-    svg
+    span.iconify
       width: 1.5rem
       height: 1.5rem
       transition: transform 0.2s ease
@@ -55,6 +53,6 @@ defineProps<{
     .icon
       background: var(--accentColor)
 
-      svg
+      span.iconify
         transform: rotate(10deg) scale(1.1)
 </style>

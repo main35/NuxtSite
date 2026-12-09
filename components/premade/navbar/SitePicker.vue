@@ -1,5 +1,4 @@
 <script setup lang="ts">
-import { Icon } from '@iconify/vue'
 import { Motion } from 'motion-v'
 import { onMounted, ref } from 'vue'
 
@@ -51,7 +50,7 @@ onMounted(() => {
             id="showShareCode"
             @click="showingShareModal = !showingShareModal"
           >
-            <Icon icon="solar:qr-code-line-duotone" />
+            <Icon name="solar:qr-code-line-duotone" />
             {{ t(showingShareModal ? 'sharing.hideQr' : 'sharing.showQr') }}
           </button>
 
@@ -81,7 +80,7 @@ onMounted(() => {
 
       <Icon
         v-if="!showingShareModal"
-        icon="solar:heart-shine-bold-duotone"
+        name="solar:heart-shine-bold-duotone"
         class="shareHeart"
       />
     </VStack>

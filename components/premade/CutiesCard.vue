@@ -1,6 +1,4 @@
 <script setup lang="ts">
-import { Icon } from '@iconify/vue'
-
 import Card from '+/layout/Card.vue'
 import HStack from '+/layout/HStack.vue'
 import CodeBlock from '+/premade/CodeBlock.vue'
@@ -45,7 +43,7 @@ const Cuties: Cutie[] = [
     <Card class="addCutieCard">
       <CardTitle title="footer.cuties.embed" icon="solar:code-bold-duotone">
         <button @click="showingAddModal = false">
-          <Icon icon="mingcute:close-fill" />
+          <Icon name="mingcute:close-fill" />
         </button>
       </CardTitle>
 
@@ -70,7 +68,7 @@ const Cuties: Cutie[] = [
     </HStack>
 
     <button @click="showingAddModal = true">
-      <Icon icon="solar:code-bold-duotone" />
+      <Icon name="solar:code-bold-duotone" />
       {{ t('footer.cuties.embed') }}
     </button>
   </Card>

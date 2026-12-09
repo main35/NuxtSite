@@ -1,13 +1,11 @@
 <script setup lang="ts">
-import { Icon } from '@iconify/vue'
-
 import type { NavLink } from ':/navLink'
 import HStack from '+/layout/HStack.vue'
 import VStack from '+/layout/VStack.vue'
 import Clock from '+/premade/Clock.vue'
 import Navbar from '+/premade/navbar/Navbar.vue'
 import SafeLink from '+/utils/SafeLink.vue'
-import { HomeNavLink, NavLinks, RingNavLink } from '$/NavLinks'
+import { HomeNavLink, NavLinks } from '$/NavLinks'
 
 const { t } = useI18n()
 const localePath = useLocalePath()
@@ -36,7 +34,7 @@ function isActive(link: NavLink): boolean {
     </SafeLink>
 
     <SafeLink
-      v-for="(link, i) in [HomeNavLink, ...NavLinks, RingNavLink]"
+      v-for="(link, i) in [HomeNavLink, ...NavLinks]"
       :to="link.link"
       class="fullWidth"
     >
@@ -48,7 +46,7 @@ function isActive(link: NavLink): boolean {
         <div class="sideNavImageContainer" :style="{ '--tint': link.tint }">
           <Icon
             v-if="link.icon"
-            :icon="
+            :name="
               isActive(link)
                 ? link.icon.replace('line-duotone', 'bold-duotone')
                 : link.icon
@@ -115,7 +113,7 @@ function isActive(link: NavLink): boolean {
       border-color: var(--foregroundColor)
 
       .sideNavImageBackground
-        background: linear-gradient(-45deg, var(--tint), hsl(from var(--tint) calc(h + 40) s l))
+        background: linear-gradient(-45deg, var(--tint), hsl(from var(--tint) calc(h + 20) s l))
         opacity: 0.4 !important
 
     &:active
@@ -135,12 +133,12 @@ function isActive(link: NavLink): boolean {
 
       .sideNavImageBackground
         transition: 0.2s
-        filter: saturate(150%)
+        filter: saturate(150%) blur(0.5rem)
         position: absolute
         inset: 0
         opacity: 0
 
-      svg
+      span.iconify
         width: 1.75rem
         height: 1.75rem
         z-index: 2

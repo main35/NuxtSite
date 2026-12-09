@@ -55,31 +55,10 @@
     "foundError": "間違いを見つけましたか？",
     "reportError": "教えてね。"
   },
-  "ring": {
-    "title": "Ring",
-    "description": "クラシックなBreakoutゲームの円形バージョンです。",
-    "controls": "マウス、A/Sキー、または矢印キーで操作します。ボールを外に出さないでください！",
-    "start": "開始",
-    "restart": "もう一度プレイ",
-    "level": "レベル",
-    "blocks": "ブロック",
-    "lives": "ライフ",
-    "gameOver": "ゲームオーバー",
-    "complete": "レベルクリア！",
-    "aria": "Ringゲーム",
-    "left": "左へ移動",
-    "right": "右へ移動",
-    "paused": "一時停止",
-    "resume": "再開",
-    "lifeLost": "ライフを失いました！",
-    "continue": "続ける",
-    "nextLevel": "次のレベルへ進んでいます..."
-  },
   "error": {
     "label": "エラー",
     "message404": "このページは見つかりませんでした。",
     "messageDefault": "もう一度試すか、ホームへ戻ってください。",
-    "goHome": "ホームへ",
-    "playRing": "Ring を遊ぶ"
+    "goHome": "ホームへ"
   }
 }

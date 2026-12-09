@@ -55,31 +55,10 @@
     "foundError": "Fehler gefunden?",
     "reportError": "Gib mir Bescheid."
   },
-  "ring": {
-    "title": "Ring",
-    "description": "Eine kreisförmige Version des klassischen Breakout-Spiels.",
-    "controls": "Bewege dich mit der Maus, A/S oder den Pfeiltasten. Lass den Ball nicht hinausfliegen!",
-    "start": "Start",
-    "restart": "Erneut spielen",
-    "level": "Level",
-    "blocks": "Blöcke",
-    "lives": "Leben",
-    "gameOver": "Spiel vorbei",
-    "complete": "Level abgeschlossen!",
-    "aria": "Ring-Spiel",
-    "left": "Nach links bewegen",
-    "right": "Nach rechts bewegen",
-    "paused": "Pausiert",
-    "resume": "Fortsetzen",
-    "lifeLost": "Du hast ein Leben verloren!",
-    "continue": "Weiter",
-    "nextLevel": "Nächstes Level wird geladen..."
-  },
   "error": {
     "label": "Fehler",
     "message404": "Diese Seite wurde nicht gefunden.",
     "messageDefault": "Versuch es erneut oder geh zurück zur Startseite.",
-    "goHome": "Zur Startseite",
-    "playRing": "Ring spielen"
+    "goHome": "Zur Startseite"
   }
 }

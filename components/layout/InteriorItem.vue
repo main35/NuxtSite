@@ -30,7 +30,7 @@ a
   padding: 0.75rem
   transition: 0.2s ease
 
-::v-deep(svg)
+::v-deep(span.iconify)
   width: 3rem
   height: 3rem
 

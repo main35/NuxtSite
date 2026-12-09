@@ -1,6 +1,4 @@
 <script setup lang="ts">
-import { Icon } from '@iconify/vue'
-
 import type SocialLink from ':/SocialLink'
 import HStack from '+/layout/HStack.vue'
 import SafeLink from '+/utils/SafeLink.vue'
@@ -31,7 +29,7 @@ onUnmounted(() => {
         <transition name="fade" mode="out-in">
           <span :key="currentLink.name">
             {{ t('links.check') }}
-            <Icon class="linkIcon" :icon="currentLink.icon" />
+            <Icon class="linkIcon" :name="currentLink.icon" />
 
             <a :href="currentLink.url">
               <strong>{{ currentLink.name }}</strong>
@@ -42,7 +40,7 @@ onUnmounted(() => {
 
       <SafeLink to="/links">
         <button class="transparent">
-          <Icon icon="solar:link-minimalistic-2-line-duotone" />
+          <Icon name="solar:link-minimalistic-2-line-duotone" />
           {{ t('app.more') }}
         </button>
       </SafeLink>

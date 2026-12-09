@@ -1,5 +1,4 @@
 <script setup lang="ts">
-import { Icon } from '@iconify/vue'
 import { computed } from 'vue'
 
 import type { PlaylistLinkType } from ':/playlists'
@@ -101,7 +100,7 @@ function getLinkTitle(type: PlaylistLinkType): string {
           rel="noopener noreferrer"
         >
           <InteriorItem class="centered">
-            <Icon :icon="getLinkIcon(link.type)" class="icon" />
+            <Icon :name="getLinkIcon(link.type)" class="icon" />
             <p>{{ getLinkTitle(link.type) }}</p>
           </InteriorItem>
         </a>

@@ -4,35 +4,28 @@ export const HomeNavLink: NavLink = {
   link: '/',
   text: 'pages.home',
   icon: 'solar:home-angle-line-duotone',
-  tint: '#7358eb',
+  tint: '#7e74ff',
 }
 
 export const LinksNavLink: NavLink = {
   link: '/links',
   text: 'pages.links',
   icon: 'solar:link-minimalistic-2-line-duotone',
-  tint: '#af58eb',
+  tint: '#8958eb',
 }
 
 export const WorkNavLink: NavLink = {
   link: '/work',
   text: 'pages.work',
   icon: 'solar:folder-open-line-duotone',
-  tint: '#378be7',
+  tint: '#5aa6ff',
 }
 
 export const ExtrasNavLink: NavLink = {
   link: '/extras',
   text: 'pages.extras',
   icon: 'solar:layers-minimalistic-line-duotone',
-  tint: '#dfac3b',
-}
-
-export const RingNavLink: NavLink = {
-  link: '/ring',
-  text: 'ring.title',
-  icon: 'solar:gamepad-line-duotone',
-  tint: '#77d8b0',
+  tint: '#ffca62',
 }
 
 export const CreatorsNavLink: NavLink = {

@@ -1,6 +1,4 @@
 <script setup lang="ts">
-import { Icon } from '@iconify/vue'
-
 import setHeadMeta from '&/setHeadMeta'
 import AppsCategoryList from '+/apps/AppsCategoryList.vue'
 import BottomFooter from '+/premade/BottomFooter.vue'
@@ -26,7 +24,7 @@ setHeadMeta({
 
       <a href="https://repos.a35hie.me" target="_blank">
         <button id="allReposButton">
-          <Icon icon="mingcute:github-fill" />
+          <Icon name="mingcute:github-fill" />
           {{ t('apps.allRepos') }}
         </button>
       </a>

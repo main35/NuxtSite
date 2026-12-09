@@ -1,6 +1,4 @@
 <script setup lang="ts">
-import { Icon } from '@iconify/vue'
-
 import SafeLink from '+/utils/SafeLink.vue'
 
 const { t } = useI18n()
@@ -11,7 +9,7 @@ const { t } = useI18n()
     <button class="fullWidth comButton prominent">
       <span class="a35hieCom">a35hie.com</span>
       {{ t('apps.allProjects') }}
-      <Icon icon="solar:arrow-right-line-duotone" />
+      <Icon name="solar:arrow-right-line-duotone" />
     </button>
   </SafeLink>
 </template>

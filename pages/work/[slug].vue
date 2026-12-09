@@ -1,5 +1,4 @@
 <script setup lang="ts">
-import { Icon } from '@iconify/vue'
 import { marked } from 'marked'
 import { computed, onMounted, ref } from 'vue'
 import { useRoute } from 'vue-router'
@@ -72,7 +71,7 @@ function getIcon(type: string): Component {
 
       <SafeLink to="/work#apps">
         <button>
-          <Icon icon="solar:arrow-left-line-duotone" />
+          <Icon name="solar:arrow-left-line-duotone" />
           {{ t('pages.work') }}
         </button>
       </SafeLink>

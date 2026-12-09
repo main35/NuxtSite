@@ -1,6 +1,4 @@
 <script setup lang="ts">
-import { Icon } from '@iconify/vue'
-
 defineProps<{
   icon: string
   tint: string
@@ -10,7 +8,7 @@ defineProps<{
 <template>
   <div class="largeIconContainer" :style="{ '--tint': tint, '--scale': 1 }">
     <div class="largeIcon">
-      <Icon :icon="icon.replace('line-duotone', 'bold-duotone')" />
+      <Icon :name="icon.replace('line-duotone', 'bold-duotone')" />
       <div class="largeIconBackground" />
     </div>
   </div>
@@ -33,14 +31,14 @@ defineProps<{
     cursor: pointer
 
     &:hover:not(:active)
-      svg
+      span.iconify
         scale: 1.1
 
       .largeIconBackground
         box-shadow: 0 0 4rem var(--tint)
         transform: rotate(10deg)
 
-    svg
+    span.iconify
       transform: rotate(25deg)
       width: 50%
       height: 50%
@@ -53,10 +51,10 @@ defineProps<{
       position: absolute
       width: 100%
       height: 100%
-      background: linear-gradient(-45deg, var(--tint), hsl(from var(--tint) calc(h + 40) s l))
+      background: linear-gradient(-45deg, var(--tint), hsl(from var(--tint) calc(h + 20) s l))
       z-index: -1
       border-radius: 35%
-      opacity: 0.7
+      opacity: 0.4
       box-shadow: 0 0 3rem var(--tint)
       transition: 0.2s ease
 

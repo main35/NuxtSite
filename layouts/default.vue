@@ -1,5 +1,4 @@
 <script setup lang="ts">
-import { Icon } from '@iconify/vue'
 import { onBeforeUnmount, onMounted, ref, watch } from 'vue'
 import { ProgressiveBlur } from 'vue-progressive-blur'
 
@@ -84,7 +83,7 @@ onBeforeUnmount(() => {
       >
         <button @click="showingUi = !showingUi">
           <Icon
-            :icon="
+            :name="
               showingUi
                 ? 'solar:window-frame-line-duotone'
                 : 'solar:window-frame-bold-duotone'
@@ -95,7 +94,7 @@ onBeforeUnmount(() => {
 
         <a href="https://ko-fi.com/s/b635cf0ef1" target="_blank">
           <button>
-            <Icon icon="solar:bag-heart-line-duotone" />{{ t('app.getWalls') }}
+            <Icon name="solar:bag-heart-line-duotone" />{{ t('app.getWalls') }}
           </button>
         </a>
       </HStack>

@@ -1,6 +1,4 @@
 <script setup lang="ts">
-import { Icon } from '@iconify/vue'
-
 import type { AppCategory } from ':/appsViews'
 import AppLink from '+/apps/AppLink.vue'
 import Card from '+/layout/Card.vue'
@@ -51,7 +49,7 @@ defineProps<{
 
             <a v-if="app.github" :href="app.github">
               <button class="transparent">
-                <Icon icon="mingcute:github-fill" width="24" height="24" />
+                <Icon name="mingcute:github-fill" width="24" height="24" />
               </button>
             </a>
           </div>
@@ -73,7 +71,7 @@ defineProps<{
   align-items: center
   background: var(--foregroundColor)
 
-  ::v-deep(svg)
+  ::v-deep(span.iconify)
     width: 1.25rem
     height: 1.25rem
 

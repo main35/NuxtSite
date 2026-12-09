@@ -1,5 +1,4 @@
 <script setup lang="ts">
-import { Icon } from '@iconify/vue'
 import { ref } from 'vue'
 
 import HStack from '+/layout/HStack.vue'
@@ -106,7 +105,7 @@ function downloadJson(): void {
       @click="downloadJson"
       :disabled="!jsonOutput"
     >
-      <Icon icon="solar:download-minimalistic-bold-duotone" />
+      <Icon name="solar:download-minimalistic-bold-duotone" />
       Download
     </button>
   </div>

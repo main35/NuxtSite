@@ -1,6 +1,4 @@
 <script setup lang="ts">
-import { Icon } from '@iconify/vue'
-
 import type { NavLink } from ':/navLink'
 import LangPickerCard from '+/langs/LangPickerCard.vue'
 import Card from '+/layout/Card.vue'
@@ -83,7 +81,7 @@ function getUwuPath(): string {
           <VStack class="fullWidth opened" v-if="open">
             <CardTitle title="navbar.go" icon="solar:documents-line-duotone">
               <button @click="open = !open">
-                <Icon icon="mingcute:close-fill" />
+                <Icon name="mingcute:close-fill" />
               </button>
             </CardTitle>
 
@@ -124,7 +122,13 @@ function getUwuPath(): string {
 
             <a :href="getUwuPath()">
               <button class="uwuButton" :class="{ prominent: uwu }">
-                <Icon :icon="uwu ? 'la:toggle-on' : 'la:toggle-off'" />
+                <Icon
+                  :name="
+                    uwu
+                      ? 'coolicons:toggle-right-bulk-sharp'
+                      : 'coolicons:toggle-left-duocolor'
+                  "
+                />
                 UwU
               </button>
             </a>
@@ -141,7 +145,7 @@ function getUwuPath(): string {
                 />
 
                 <Icon
-                  icon="solar:home-angle-bold-duotone"
+                  name="solar:home-angle-bold-duotone"
                   aria-label="Go Home"
                   id="homeButton"
                 />
@@ -150,7 +154,7 @@ function getUwuPath(): string {
 
             <HStack class="opener small" @click="open = !open">
               <h3 class="name" v-if="showingNavProfile">{{ t('name') }}</h3>
-              <Icon icon="solar:alt-arrow-up-linear" />
+              <Icon name="solar:alt-arrow-up-linear" />
             </HStack>
 
             <HStack class="navigationLinks">
@@ -165,7 +169,7 @@ function getUwuPath(): string {
                 >
                   <button class="transparent navigationLink">
                     <Icon
-                      :icon="
+                      :name="
                         isActive(link)
                           ? link.icon.replace('line-duotone', 'bold-duotone')
                           : link.icon
@@ -210,7 +214,7 @@ function getUwuPath(): string {
             class="startButtonContainer"
           >
             <HStack class="opener startButton" @click="open = !open">
-              <Icon icon="solar:widget-5-line-duotone" />
+              <Icon name="solar:widget-5-line-duotone" />
               <h3>{{ t('app.menu') }}</h3>
             </HStack>
           </Card>
@@ -282,7 +286,7 @@ function getUwuPath(): string {
         .opener
           cursor: pointer
 
-          svg
+          span.iconify
             width: 1.5rem
             height: 1.5rem
 
@@ -296,7 +300,7 @@ function getUwuPath(): string {
           .startButton
             width: 100%
 
-            svg
+            span.iconify
               width: 1.5rem
               height: 1.5rem
 
@@ -349,7 +353,7 @@ function getUwuPath(): string {
                 overflow: hidden
                 white-space: nowrap
 
-              svg
+              span.iconify
                 width: 1.75rem !important
                 height: 1.75rem !important
 
@@ -360,7 +364,7 @@ function getUwuPath(): string {
             padding: 0
             margin: 0.75rem 0
 
-            svg
+            span.iconify
               height: 1.25rem
               width: 1.25rem
 

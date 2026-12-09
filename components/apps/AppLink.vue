@@ -1,5 +1,4 @@
 <script setup lang="ts">
-import { Icon } from '@iconify/vue'
 import { computed } from 'vue'
 
 const localePath = useLocalePath()
@@ -27,7 +26,7 @@ const isExternal = computed(() => {
   >
     <button :disabled="disabled ?? false" class="appLinkButton">
       <Icon
-        :icon="
+        :name="
           disabled
             ? 'solar:clock-circle-line-duotone'
             : 'solar:arrow-right-up-line-duotone'

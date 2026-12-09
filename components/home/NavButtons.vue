@@ -1,6 +1,4 @@
 <script setup lang="ts">
-import { Icon } from '@iconify/vue'
-
 import VStack from '+/layout/VStack.vue'
 import SafeLink from '+/utils/SafeLink.vue'
 import { NavLinks } from '$/NavLinks'
@@ -15,7 +13,7 @@ const { t } = useI18n()
         class="transparent navButton"
         :disabled="$route.path.includes(link.link)"
       >
-        <Icon v-if="link.icon" :icon="link.icon" />
+        <Icon v-if="link.icon" :name="link.icon" />
         {{ t(link.text) }}
       </button>
     </SafeLink>
@@ -28,7 +26,7 @@ const { t } = useI18n()
   transition: 0.2s ease
   justify-content: flex-start
 
-  svg
+  span.iconify
     transition: 0.2s ease
     width: 1.5rem !important
     height: 1.5rem !important
@@ -36,6 +34,6 @@ const { t } = useI18n()
   &:hover
     padding-inline-start: 0.5rem
 
-    svg
+    span.iconify
       transform: rotate(10deg)
 </style>

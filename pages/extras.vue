@@ -1,8 +1,6 @@
 <script setup lang="ts">
 import '@/styles/kofiTools.sass'
 
-import { Icon } from '@iconify/vue'
-
 import setHeadMeta from '&/setHeadMeta'
 import Card from '+/layout/Card.vue'
 import HStack from '+/layout/HStack.vue'
@@ -40,7 +38,7 @@ useHead({
 
       <a href="https://a35hie.gumroad.com" target="_blank">
         <button id="goToGumroadButton">
-          <icon icon="mingcute:gumroad-fill" />
+          <Icon name="mingcute:gumroad-fill" />
           Gumroad
         </button>
       </a>
@@ -87,7 +85,7 @@ useHead({
           </HStack>
           <a download :href="`/cursors${cursor.downloadURL}`">
             <button>
-              <Icon icon="iconoir:finder" width="24" height="24" />
+              <Icon name="iconoir:finder" width="24" height="24" />
               {{ t('goodies.cursors.download') }}
             </button>
           </a>

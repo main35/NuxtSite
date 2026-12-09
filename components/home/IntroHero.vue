@@ -1,5 +1,4 @@
 <script setup lang="ts">
-import { Icon } from '@iconify/vue'
 import { ProgressiveBlur } from 'vue-progressive-blur'
 
 import HStack from '+/layout/HStack.vue'
@@ -48,7 +47,7 @@ if (uwu.value) {
     <div class="heroMedia">
       <SafeLink v-if="currentArt" :to="currentArt.origUrl">
         <button class="heroMediaAttribution">
-          <Icon icon="solar:pallete-2-line-duotone" />
+          <Icon name="solar:pallete-2-line-duotone" />
           {{ t('intro.artBy', { artist: currentArt.artist }) }}
         </button>
       </SafeLink>
@@ -76,14 +75,14 @@ if (uwu.value) {
         <HStack>
           <SafeLink to="https://github.com/a35hie">
             <button>
-              <Icon icon="mingcute:github-fill" />
+              <Icon name="mingcute:github-fill" />
               {{ t('intro.github') }}
             </button>
           </SafeLink>
 
           <SafeLink to="mailto:ash@a35.dev">
             <button>
-              <Icon icon="solar:plain-line-duotone" />
+              <Icon name="solar:plain-line-duotone" />
               {{ t('intro.email') }}
             </button>
           </SafeLink>
@@ -91,7 +90,7 @@ if (uwu.value) {
 
         <SafeLink to="/links">
           <button class="transparent">
-            <Icon icon="solar:link-minimalistic-2-line-duotone" />
+            <Icon name="solar:link-minimalistic-2-line-duotone" />
             {{ t('app.more') }}
           </button>
         </SafeLink>

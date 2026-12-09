@@ -40,6 +40,7 @@ export default defineNuxtConfig({
     'motion-v/nuxt',
     'nuxt-og-image',
     'nuxt-shiki',
+    '@nuxt/icon/module',
   ],
 
   alias: {

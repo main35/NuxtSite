@@ -1,5 +1,4 @@
 <script setup lang="ts">
-import { Icon } from '@iconify/vue'
 import type { BundledLanguage } from 'shiki'
 
 import HStack from '+/layout/HStack.vue'
@@ -42,7 +41,7 @@ async function copyCode() {
 
       <button class="copyButton" @click="copyCode">
         <Icon
-          :icon="copied ? 'solar:copy-bold-duotone' : 'solar:copy-line-duotone'"
+          :name="copied ? 'solar:copy-bold-duotone' : 'solar:copy-line-duotone'"
         />
         {{ t('copy') }}
       </button>

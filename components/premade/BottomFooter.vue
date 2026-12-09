@@ -1,6 +1,4 @@
 <script setup lang="ts">
-import { Icon } from '@iconify/vue'
-
 import NavButtons from '+/home/NavButtons.vue'
 import HStack from '+/layout/HStack.vue'
 import VStack from '+/layout/VStack.vue'
@@ -37,7 +35,7 @@ const meta = useRuntimeConfig()
 
             <a href="https://repos.a35hie.me/main35/NuxtSite" target="_blank">
               <button>
-                <Icon icon="mingcute:github-fill" />
+                <Icon name="mingcute:github-fill" />
                 {{ t('footer.codeOnGh') }}
               </button>
             </a>
@@ -80,7 +78,7 @@ const meta = useRuntimeConfig()
 </template>
 
 <style scoped lang="sass">
-svg#logoLarge
+span.iconify#logoLarge
   width: 94%
   height: auto
   margin: 1rem 3%

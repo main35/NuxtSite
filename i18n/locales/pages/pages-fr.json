@@ -55,31 +55,10 @@
     "foundError": "Vous avez trouvé une erreur ?",
     "reportError": "Fais-moi signe."
   },
-  "ring": {
-    "title": "Ring",
-    "description": "Une version circulaire du célèbre jeu Breakout.",
-    "controls": "Déplacez-vous avec la souris, A/S ou les flèches. Ne laissez pas la balle sortir !",
-    "start": "Commencer",
-    "restart": "Rejouer",
-    "level": "Niveau",
-    "blocks": "Blocs",
-    "lives": "Vies",
-    "gameOver": "Partie terminée",
-    "complete": "Niveau terminé !",
-    "aria": "Jeu Ring",
-    "left": "Déplacer à gauche",
-    "right": "Déplacer à droite",
-    "paused": "En pause",
-    "resume": "Reprendre",
-    "lifeLost": "Vous avez perdu une vie !",
-    "continue": "Continuer",
-    "nextLevel": "Passage au niveau suivant..."
-  },
   "error": {
     "label": "Erreur",
     "message404": "Cette page est introuvable.",
     "messageDefault": "Réessaie ou retourne à l’accueil.",
-    "goHome": "Accueil",
-    "playRing": "Jouer à Ring"
+    "goHome": "Accueil"
   }
 }
